@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>7ux</title>
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        text-align: center;
+        color: white;
+        animation: parpadeo 0.5s infinite;
+    }
+
+    @keyframes parpadeo {
+        0% { background-color: black; }
+        50% { background-color: red; }
+        100% { background-color: black; }
+    }
+
+    h1 {
+        font-size: 50px;
+        margin-top: 20%;
+        text-shadow: 0 0 20px red;
+    }
+
+    p {
+        font-size: 25px;
+    }
+</style>
+</head>
+<body>
+
+<h1>⚠️ FUISTE HACKEADO MAMAÑEMA ⚠️</h1>
+<p id="device"></p>
+<p>Atacante: 7ux 😈</p>
+<p>Tu WhatsApp fue crackeado</p>
+<p>Enviando datos...</p>
+
+<script>
+    let userAgent = navigator.userAgent.toLowerCase();
+    let deviceText = "Dispositivo desconocido";
+
+    if (userAgent.includes("iphone")) {
+        deviceText = "📱 Tu iPhone ha sido comprometido";
+    } else if (userAgent.includes("android")) {
+        deviceText = "📱 Tu Android ha sido comprometido";
+    }
+
+    document.getElementById("device").innerText = deviceText;
+</script>
+
+</body>
+</html>
